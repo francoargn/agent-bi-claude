@@ -1,0 +1,45 @@
+{
+  "rotacion_inventario": {
+    "descripcion": "Rotación mínima aceptable por categoría de producto (veces por año)",
+    "reglas": {
+      "Bikes": 8,
+      "Components": 12,
+      "Clothing": 6,
+      "Accessories": 15
+    },
+    "alerta": "Si la rotación es menor al mínimo, el producto está en riesgo de sobrestock"
+  },
+  "periodos_fiscales": {
+    "descripcion": "Períodos fiscales de la empresa",
+    "año_fiscal_inicio": "julio",
+    "trimestres": {
+      "Q1": "julio - septiembre",
+      "Q2": "octubre - diciembre",
+      "Q3": "enero - marzo",
+      "Q4": "abril - junio"
+    }
+  },
+  "kpis_objetivo": {
+    "ticket_promedio_meta": 3500,
+    "margen_minimo": 0.35,
+    "crecimiento_ventas_meta": 0.12,
+    "descripcion": "Si el ticket promedio cae debajo de $3500, es señal de deterioro en la mezcla de productos. Investigar si se están vendiendo más productos de bajo valor o si hay descuentos excesivos."
+  },
+  "clasificacion_clientes": {
+    "VIP": "compras anuales mayores a $100,000",
+    "Regular": "compras anuales entre $10,000 y $100,000",
+    "En riesgo": "sin compras en los últimos 6 meses",
+    "Nuevo": "primera compra en los últimos 3 meses"
+  },
+  "ticket_promedio": {
+    "umbral_critico": 2000,
+    "umbral_alerta": 3000,
+    "umbral_optimo": 3500,
+    "regla": "Ticket < $2000 es crítico y requiere acción inmediata. Entre $2000-$3000 es alerta. Mayor a $3500 es óptimo.",
+    "acciones": {
+      "critico": "Revisar mix de productos, eliminar descuentos agresivos, foco en upselling",
+      "alerta": "Monitorear tendencia, revisar política de precios",
+      "optimo": "Mantener estrategia actual, buscar replicar en otros territorios"
+    }
+  }
+}
